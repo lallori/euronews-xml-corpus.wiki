@@ -140,11 +140,10 @@ Inside the unsure tag you must insert the character “y”.
 
 
 ## 3. Case Scenario
-We find an Avviso which comprises two folios, 12r and 12v, and the transcription continues on the verso.
+We find an Avviso which comprises three folios, 12r and 12v, and the transcription continues on 13r.
  
 
-Folio - 12r
-
+**Folio - 12r**
 _Standard transcription:_
 
 Adviso per littera del secretario del reverendissimo di Trento
@@ -198,6 +197,83 @@ Da Olma di XII di Febraro</transc>
 </newsFrom>
 
 ```
+
+**Folio - 12v**
+_Standard transcription:_
+
+Adviso da Lione del 14
+
+Haviamo lettere d'Inghilterra di 2 che hanno eletto il figlio e si metteno in ordine per fare la coronatione, e si è tagliata la testa a quel Duca di Nofolch che era in prigione per che il Re lascio li fatti tagliata.
+
+Da Genova del 14
+
+Qui si attende a risquotere li prestiti per l'Impresa di Monteoglio, la quale non si fara sino alla risposta di Sua Maesta.
+
+Da Olma del XII sul medesimo aviso da
+
+Il Langravio domandava misericordia a Sua Maesta e la Regina Maria l'adiutava e faceva ogni opera li perdonasse, onde si crede Sua Maesta habbia andare a Francfort e quivi verra
+
+_Encoded transcription:_
+```xml
+<newsFrom>
+  <from>Deustchland</from>
+  <date>12/02/1547</date>
+  <transc>[...]</transc>
+  <wordCount>23</wordCount>
+  <position>5</position>
+</newsFrom>
+<newsFrom>
+  <from>Kostanz</from>
+  <date>12/02/1547</date>
+  <transc>[...]</transc>
+  <wordCount>26</wordCount>
+  <position>6</position>
+</newsFrom>
+<newsHeader>
+  <hub>Lyon</hub>
+  <date>14/02/1574</date>
+  <transc>Adviso da Lione del 14</transc>
+</newsHeader>
+<newsFrom>
+  <from>England</from>
+  <date>14/02/1547</date>
+  <transc>Haviamo lettere d'Inghilterra di 2 che hanno eletto il figlio e si metteno in ordine per fare la coronatione, e si &#xE8; tagliata la testa a quel Duca di Nofolch che era in prigione per che il Re lascio li fatti tagliata.</transc>
+  <wordCount>42</wordCount>
+  <position>7</position>
+</newsFrom>
+<newsFrom>
+  <from>Genova</from>
+  <date>14/02/1547</date>
+  <transc>Qui si attende a risquotere li prestiti per l'Impresa di Monteoglio, la quale non si fara sino alla risposta di Sua Maesta.</transc>
+  <wordCount>22</wordCount>
+  <position>8</position>
+</newsFrom>
+<newsHeader>
+  <hub>Ulm</hub>
+  <date>12/02/1574</date>
+  <transc>Da Olma del XII sul medesimo aviso da</transc>
+</newsHeader>
+
+<newsFrom>
+  <from>Ulm</from>
+  <date>12/02/1547</date>
+  <transc>Il Langravio domandava misericordia a Sua Maesta e la Regina Maria l'adiutava e faceva ogni opera li perdonasse, onde si crede Sua Maesta habbia andare a Francfort e quivi verra</transc>
+```
+**13 recto**
+_Standard transcription:_
+il buon Langravio colla [proposed reading: corda già] al collo e Sua Maesta si risolvera a castigare [...]
+
+_Encoded transcription:_
+```xml
+   il buon Langravio colla [proposed reading: corda già] al collo e Sua Maesta si risolvera a castigare[...][...]</transc>
+   <wordCount>56</wordCount>
+   <position>9</position>
+</newsFrom>	
+```
+
+
+4. Rules for Synopses
+TODO
 
 
 
