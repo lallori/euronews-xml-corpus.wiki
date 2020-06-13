@@ -38,18 +38,18 @@ To be able to include additional fields for the Euronews project inside the MIA 
 Image 1 - MIA’s  transcription edit view
 
 
-##2. Rules for Transcriptions
+## 2. Rules for Transcriptions
 XML tags must be inserted into the transcription edit view.
 
 Two main different sections:
 
-###2.1. NewsHeader:
-It is the Title in the Avviso - identified by xml tag <newsHeader> which has three subfields (nested)
-Place where the avviso is from - identified by tag in the original name <hub>
-Date in the title  - identified by tag <date>
-Place of Transit - identified by tag <plTransit>
-Place of Transit Date - identified by tag <plTransitDate>
-Transcription of the actual title  - identified by tag <transc>
+### 2.1. NewsHeader:
+It is the Title in the Avviso - identified by xml tag `<newsHeader>` which has three subfields (nested)
+Place where the avviso is from - identified by tag in the original name `<hub>`
+Date in the title  - identified by tag `<date>`
+Place of Transit - identified by tag `<plTransit>`
+Place of Transit Date - identified by tag `<plTransitDate>`
+Transcription of the actual title  - identified by tag `<transc>`
 
 Example:
 
