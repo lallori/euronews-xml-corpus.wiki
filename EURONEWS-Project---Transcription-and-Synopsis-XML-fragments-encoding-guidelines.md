@@ -53,13 +53,13 @@ Transcription of the actual title  - identified by tag `<transc>`
 
 Example:
 
-`<newsHeader>
+```<newsHeader>
   <hub>Augsburg</hub>
   <date>09/01/1574</date>
   <plTransit>Ulm</plTransit>
   <plTransitDate>09/01/1574</plTransitDate>
   <transc>Summario d'avvisi per lettere dalla Corte Cesarea delli 8 et 9 di Gennaio 1547 date in Augusta.</transc>
-</newsHeader>`
+</newsHeader>```
 
 
 
