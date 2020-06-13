@@ -4,11 +4,17 @@ Version: 1.0.0
 
 Editors:
 Lorenzo Allori <lorenzo.allori@gmail.com>
+
 Brendan Dooley <B.Dooley@ucc.ie>
+
 Sara Mansutti <sara.mansutti11@gmail.com>
+
 Carlotta Paltrinieri <carlotta.paltrinieri89@gmail.com>
+
 Wouter Kreuze <kreuzewp@gmail.com>
+
 Davide Boerio <davideboerio86@gmail.com> 
+
 
 Reference Files:
 XSD Schema: TODO
