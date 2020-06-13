@@ -257,7 +257,7 @@ _Encoded transcription:_
 <newsFrom>
   <from>Ulm</from>
   <date>12/02/1547</date>
-  <transc>Il Langravio domandava misericordia a Sua Maesta e la Regina Maria l'adiutava e faceva ogni opera li perdonasse, onde si crede Sua Maesta habbia andare a Francfort e quivi verra</transc>
+  <transc>Il Langravio domandava misericordia a Sua Maesta e la Regina Maria l'adiutava e faceva ogni opera li perdonasse, onde si crede Sua Maesta habbia andare a Francfort e quivi verra
 ```
 **13 recto**
 _Standard transcription:_
