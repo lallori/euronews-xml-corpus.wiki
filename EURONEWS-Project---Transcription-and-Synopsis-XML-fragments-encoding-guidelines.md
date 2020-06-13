@@ -53,7 +53,8 @@ Transcription of the actual title  - identified by tag `<transc>`
 
 Example:
 
-```<newsHeader>
+```xml
+<newsHeader>
   <hub>Augsburg</hub>
   <date>09/01/1574</date>
   <plTransit>Ulm</plTransit>
