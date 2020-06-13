@@ -28,3 +28,4 @@ XSD Schema: TODO
 To be able to include additional fields for the Euronews project inside the MIA framework we decided to encode the transcription field and the synopsis with XML tags in order to be able to easily process this information later with other systems (cross-compatibility).
 
 
+[[https://github.com/lallori/euronews-documentation/blob/master/images/image1.png]]
