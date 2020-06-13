@@ -23,8 +23,8 @@ XSD Schema: TODO
 
 1. Abstract
 2. Rules for Transcriptions
-2.1. NewsHeader
-2.2. NewsFrom
+- NewsHeader
+- NewsFrom
 3. Case Scenario
 4. Rules for Synopses
 
