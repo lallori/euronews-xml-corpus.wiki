@@ -60,7 +60,8 @@ Example:
   <plTransit>Ulm</plTransit>
   <plTransitDate>09/01/1574</plTransitDate>
   <transc>Summario d'avvisi per lettere dalla Corte Cesarea delli 8 et 9 di Gennaio 1547 date in Augusta.</transc>
-</newsHeader>```
+</newsHeader>
+```
 
 ### 2.1. NewsFrom
 It identifies the single news - identified by tag `<newsFrom>` which has three subfields
@@ -90,7 +91,113 @@ If you are not interested in transcribing some news, at least write this informa
 
 N.B. [...] identifies only an empty transcription, please use it only inside this tag.
 
+Example:
+```xml
+<newsFrom>
+  <from>Augsburg</from>
+  <date>08/01/1547 09/01/1547</date>
+  <plTransit>Ulm</plTransit>
+  <plTransitDate>09/01/1574</plTransitDate>
+  <transc>Chel signor Ferrando Gonzaga teneva ordine da Sua Maest&#xE0; di mettere in Genova di pi&#xF9; trecento fanti sotto il colonnello Augustino Spinola, per assicurarsi meglio delle cose di quella citt&#xE0; intendendosi massime che si fortificava Antibo, et che quattro galere di Marsilia si preparavano per accostarsi a Genova. Chel Duca d'Alva non era ancora partito per Spagna perche si attendeva a mosse confulse in quella corte.</transc>
+  <wordCount>66</wordCount>
+  <position>1</position>
+</newsFrom>
+```
 
+N.B. 
+Multiple value in subfields <from> and <hub> have to be separated by , (comma)
+`<hub>Ulm, England</hub>`
+or
+`<from>Ulm, England</from>`
+
+If you have a date but a place of origin or a hub cannot be inferred, please do insert unknown:
+`<hub>NA</hub>`
+or
+`<from>NA</from>`
+
+Multiple values in subfields `<date>` have to be separated by white spaces:
+`<date>12/02/1547 14/02/1547</date>`
+
+Date format to be used is DD/MM/YYYY - put 0 if single number (02 as February)- put “NA” if a value is not present (NA/02/1547).
+
+If a news transcription continues in the following folio, please leave the `<transc>` open and close the `</transc>` in the next folio.
+
+Example in next folio:
+```xml
+   partito per Spagna perche si attendeva a mosse confulse in quella corte.</transc>
+   <wordCount>66</wordCount>
+   <position>4</position>
+</newsFrom>
+```
+
+If a <date> or a <hub> or a <from> is/are unsure. Please insert the unsure tag after the specific tag such as: 
+```xml
+<date>09/01/1574</date><dateUnsure>y</dateUnsure>
+<hub>Augusta</hub><hubUnsure>y</hubUnsure>
+<from>Ulm</from><fromUnsure>y</fromUnsure>
+```
+Inside the unsure tag you must insert the character “y”.
+
+
+## 3. Case Scenario
+We find an Avviso which comprises two folios, 12r and 12v, and the transcription continues on the verso.
+ 
+
+Folio - 12r
+
+_Standard transcription:_
+
+Adviso per littera del secretario del reverendissimo di Trento
+Da Olma di XII di Febraro
+
+Il Reverendissimo di Augusta ai 14 si partira spedito da Sua Maesta come si crede all'Arcivescovo fratello di Baviera. 
+Qui s'è publicata la morte del Re d'Inghilterra ch'ha fatto testamento a raccomandato il figlio el regno e ogni sua cosa a Caesare, talmente che il figlio s'incoronerà e sara il regno hereditatio contra l'uso de passati, e l'Isola già quattro anni stabili tal cosa [...] a Sua Maesta la quale ordina suo homo per mandarlo la a condolersi [...] 
+Che vi erano romori che Svizzeri s'armano per Francia, ma incerti. 
+Il Duca di Saxonia s'era partito dall'obsidione di Lipsia con pocha reputatione e perdita della monitione e nel suo esercito era surta nuova infirmita e di mala sorte e li serrati erano saltati fuora e ripreso uno castillo che fu gia del Duca Mauritio, et di qui la partita del Marignano era sospesa che non si partirebbe sino a nuovi advisi [...]
+
+_Encoded transcription:_
+
+```xml
+<newsHeader>
+  <hub>Ulm</hub>
+  <date>14/02/1574</date>
+  <transc>Adviso per littera del secretario del reverendissimo di Trento
+Da Olma di XII di Febraro</transc>
+</newsHeader>
+
+<newsFrom>
+  <from>Ulm</from>
+  <date>12/02/1547</date>
+  <transc>Il Reverendissimo di Augusta ai 14 si partira spedito da Sua Maesta come si crede all'Arcivescovo fratello di Baviera.</transc>
+  <wordCount>19</wordCount>
+  <position>1</position>
+</newsFrom>
+
+<newsFrom>
+  <from>Ulm, England</from>
+  <date>12/02/1547</date>
+  <transc>Qui s'&#xE8; publicata la morte del Re d'Inghilterra ch'ha fatto testamento a raccomandato il figlio el regno e ogni sua cosa a Caesare, talmente che il figlio s'incoroner&#xE0; e sar&#xE0; il regno hereditatio contra l'uso de passati, e l'Isola gi&#xE0; quattro anni stabili tal cosa [...] a Sua Maest&#xE0; la quale ordina suo homo per mandarlo la a condolersi [...]</transc>
+  <wordCount>88</wordCount>
+  <position>2</position>
+</newsFrom>
+
+<newsFrom>
+  <from>Schweiz</from>
+  <date>12/02/1547</date>
+  <transc>Che vi erano romori che Svizzeri s'armano per Francia, ma incerti.</transc>
+  <wordCount>11</wordCount>
+  <position>3</position>
+</newsFrom>
+
+<newsFrom>
+  <from>Leipzig</from>
+  <date>12/02/1547</date>
+  <transc>Il Duca di Saxonia s'era partito dall'obsidione di Lipsia con pocha reputatione e perdita della monitione e nel suo esercito era surta nuova infirmita e di mala sorte e li serrati erano saltati fuora e ripreso uno castillo che fu gia del Duca Mauritio, et di qui la partita del Marignano era sospesa che non si partirebbe sino a nuovi advisi [...].</transc>
+  <wordCount>64</wordCount>
+  <position>4</position>
+</newsFrom>
+
+```
 
 
 
