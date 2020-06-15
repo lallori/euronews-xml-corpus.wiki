@@ -75,7 +75,7 @@ N.B.the “hub” of the first title is actually in 95% of the cases the Place o
 
 N.B. each “from” value should be typed in with the name of the Principal name in the MIA database (normally is the name of the place in its language, for ex. London (not Londra), Roma (not Rome).
 
-* wordCount (count of the words in the single news - It is not the number of words in the transcription but one of the manuscript image; use the transcription if complete). Words with apostrophes count as a single word.  - identified by tag `<wordCount>`
+* wordCount (count of the words in the single news - It is not the number of words in the transcription but one of the manuscript image use the transcription if complete). Words with apostrophes count as a single word.  - identified by tag `<wordCount>`
 
 * Position (position of the news in the document - (number): the position number is sequential, it doesn’t start again from 1 when there is a new `<newsHeader>` and a new `<hub>`. - identified by tag `<position>`
 
@@ -98,7 +98,7 @@ Example:
   <date>08/01/1547 09/01/1547</date>
   <plTransit>Ulm</plTransit>
   <plTransitDate>09/01/1574</plTransitDate>
-  <transc>Chel signor Ferrando Gonzaga teneva ordine da Sua Maestà di mettere in Genova di pi&#xF9; trecento fanti sotto il colonnello Augustino Spinola, per assicurarsi meglio delle cose di quella citt&#xE0; intendendosi massime che si fortificava Antibo, et che quattro galere di Marsilia si preparavano per accostarsi a Genova. Chel Duca d'Alva non era ancora partito per Spagna perche si attendeva a mosse confulse in quella corte.</transc>
+  <transc>Chel signor Ferrando Gonzaga teneva ordine da Sua Maestà di mettere in Genova di più trecento fanti sotto il colonnello Augustino Spinola, per assicurarsi meglio delle cose di quella città intendendosi massime che si fortificava Antibo, et che quattro galere di Marsilia si preparavano per accostarsi a Genova. Chel Duca d'Alva non era ancora partito per Spagna perche si attendeva a mosse confulse in quella corte.</transc>
   <wordCount>66</wordCount>
   <position>1</position>
 </newsFrom>
@@ -175,7 +175,7 @@ Da Olma di XII di Febraro</transc>
 <newsFrom>
   <from>Ulm, England</from>
   <date>12/02/1547</date>
-  <transc>Qui s'&#xE8; publicata la morte del Re d'Inghilterra ch'ha fatto testamento a raccomandato il figlio el regno e ogni sua cosa a Caesare, talmente che il figlio s'incoroner&#xE0; e sar&#xE0; il regno hereditatio contra l'uso de passati, e l'Isola gi&#xE0; quattro anni stabili tal cosa [...] a Sua Maest&#xE0; la quale ordina suo homo per mandarlo la a condolersi [...]</transc>
+  <transc>Qui s'è publicata la morte del Re d'Inghilterra ch'ha fatto testamento a raccomandato il figlio el regno e ogni sua cosa a Caesare, talmente che il figlio s'incoronerà e sarà il regno hereditatio contra l'uso de passati, e l'Isola già quattro anni stabili tal cosa [...] a Sua Maestà la quale ordina suo homo per mandarlo la a condolersi [...]</transc>
   <wordCount>88</wordCount>
   <position>2</position>
 </newsFrom>
@@ -237,7 +237,7 @@ _Encoded transcription:_
 <newsFrom>
   <from>England</from>
   <date>14/02/1547</date>
-  <transc>Haviamo lettere d'Inghilterra di 2 che hanno eletto il figlio e si metteno in ordine per fare la coronatione, e si &#xE8; tagliata la testa a quel Duca di Nofolch che era in prigione per che il Re lascio li fatti tagliata.</transc>
+  <transc>Haviamo lettere d'Inghilterra di 2 che hanno eletto il figlio e si metteno in ordine per fare la coronatione, e si è tagliata la testa a quel Duca di Nofolch che era in prigione per che il Re lascio li fatti tagliata.</transc>
   <wordCount>42</wordCount>
   <position>7</position>
 </newsFrom>
