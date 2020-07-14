@@ -75,6 +75,8 @@ N.B.the “hub” of the first title is actually in 95% of the cases the Place o
 
 N.B. each “from” value should be typed in with the name of the Principal name in the MIA database (normally is the name of the place in its language, for ex. London (not Londra), Roma (not Rome).
 
+* newsTopic: Health, Military, Religion, Diplomacy, Commerce, Politics, Dynasty, Nature, Government, Art.
+
 * wordCount (count of the words in the single news - It is not the number of words in the transcription but one of the manuscript image use the transcription if complete). Words with apostrophes count as a single word.  - identified by tag `<wordCount>`
 
 * Position (position of the news in the document - (number): the position number is sequential, it doesn’t start again from 1 when there is a new `<newsHeader>` and a new `<hub>`. - identified by tag `<position>`
@@ -99,6 +101,8 @@ Example:
   <plTransit>Ulm</plTransit>
   <plTransitDate>09/01/1574</plTransitDate>
   <transc>Chel signor Ferrando Gonzaga teneva ordine da Sua Maestà di mettere in Genova di più trecento fanti sotto il colonnello Augustino Spinola, per assicurarsi meglio delle cose di quella città intendendosi massime che si fortificava Antibo, et che quattro galere di Marsilia si preparavano per accostarsi a Genova. Chel Duca d'Alva non era ancora partito per Spagna perche si attendeva a mosse confulse in quella corte.</transc>
+<newsTopic>Diplomacy</newsTopic>
+<newsTopic>Health</newsTopic>
   <wordCount>66</wordCount>
   <position>1</position>
 </newsFrom>
@@ -125,6 +129,7 @@ If a news transcription continues in the following folio, please leave the `<tra
 Example in next folio:
 ```xml
    partito per Spagna perche si attendeva a mosse confulse in quella corte.</transc>
+   <newsTopic>Health</newsTopic>
    <wordCount>66</wordCount>
    <position>4</position>
 </newsFrom>
@@ -168,6 +173,7 @@ Da Olma di XII di Febraro</transc>
   <from>Ulm</from>
   <date>12/02/1547</date>
   <transc>Il Reverendissimo di Augusta ai 14 si partira spedito da Sua Maesta come si crede all'Arcivescovo fratello di Baviera.</transc>
+  <newsTopic>Health</newsTopic>
   <wordCount>19</wordCount>
   <position>1</position>
 </newsFrom>
@@ -176,6 +182,7 @@ Da Olma di XII di Febraro</transc>
   <from>Ulm, England</from>
   <date>12/02/1547</date>
   <transc>Qui s'è publicata la morte del Re d'Inghilterra ch'ha fatto testamento a raccomandato il figlio el regno e ogni sua cosa a Caesare, talmente che il figlio s'incoronerà e sarà il regno hereditatio contra l'uso de passati, e l'Isola già quattro anni stabili tal cosa [...] a Sua Maestà la quale ordina suo homo per mandarlo la a condolersi [...]</transc>
+  <newsTopic>Health</newsTopic>
   <wordCount>88</wordCount>
   <position>2</position>
 </newsFrom>
@@ -184,6 +191,7 @@ Da Olma di XII di Febraro</transc>
   <from>Schweiz</from>
   <date>12/02/1547</date>
   <transc>Che vi erano romori che Svizzeri s'armano per Francia, ma incerti.</transc>
+  <newsTopic>Health</newsTopic>
   <wordCount>11</wordCount>
   <position>3</position>
 </newsFrom>
@@ -192,6 +200,7 @@ Da Olma di XII di Febraro</transc>
   <from>Leipzig</from>
   <date>12/02/1547</date>
   <transc>Il Duca di Saxonia s'era partito dall'obsidione di Lipsia con pocha reputatione e perdita della monitione e nel suo esercito era surta nuova infirmita e di mala sorte e li serrati erano saltati fuora e ripreso uno castillo che fu gia del Duca Mauritio, et di qui la partita del Marignano era sospesa che non si partirebbe sino a nuovi advisi [...].</transc>
+  <newsTopic>Health</newsTopic>
   <wordCount>64</wordCount>
   <position>4</position>
 </newsFrom>
@@ -219,6 +228,7 @@ _Encoded transcription:_
   <from>Deustchland</from>
   <date>12/02/1547</date>
   <transc>[...]</transc>
+  <newsTopic>Health</newsTopic>
   <wordCount>23</wordCount>
   <position>5</position>
 </newsFrom>
@@ -226,6 +236,7 @@ _Encoded transcription:_
   <from>Kostanz</from>
   <date>12/02/1547</date>
   <transc>[...]</transc>
+  <newsTopic>Health</newsTopic>
   <wordCount>26</wordCount>
   <position>6</position>
 </newsFrom>
@@ -233,11 +244,13 @@ _Encoded transcription:_
   <hub>Lyon</hub>
   <date>14/02/1574</date>
   <transc>Adviso da Lione del 14</transc>
+  <newsTopic>Health</newsTopic>
 </newsHeader>
 <newsFrom>
   <from>England</from>
   <date>14/02/1547</date>
   <transc>Haviamo lettere d'Inghilterra di 2 che hanno eletto il figlio e si metteno in ordine per fare la coronatione, e si è tagliata la testa a quel Duca di Nofolch che era in prigione per che il Re lascio li fatti tagliata.</transc>
+  <newsTopic>Health</newsTopic>
   <wordCount>42</wordCount>
   <position>7</position>
 </newsFrom>
@@ -245,6 +258,7 @@ _Encoded transcription:_
   <from>Genova</from>
   <date>14/02/1547</date>
   <transc>Qui si attende a risquotere li prestiti per l'Impresa di Monteoglio, la quale non si fara sino alla risposta di Sua Maesta.</transc>
+  <newsTopic>Health</newsTopic>
   <wordCount>22</wordCount>
   <position>8</position>
 </newsFrom>
@@ -266,6 +280,7 @@ il buon Langravio colla [proposed reading: corda già] al collo e Sua Maesta si 
 _Encoded transcription:_
 ```xml
    il buon Langravio colla [proposed reading: corda già] al collo e Sua Maesta si risolvera a castigare[...][...]</transc>
+   <newsTopic>Health</newsTopic>
    <wordCount>56</wordCount>
    <position>9</position>
 </newsFrom>	
