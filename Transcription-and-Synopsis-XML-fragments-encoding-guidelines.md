@@ -87,8 +87,8 @@ If you are not interested in transcribing some news, at least write this informa
 <from>
 <date>
 <transc>[...]</transc>
-<wordCount>
-<position>
+<wordCount\>
+<position\>
 ```
 
 N.B. [...] identifies only an empty transcription, please use it only inside this tag.
