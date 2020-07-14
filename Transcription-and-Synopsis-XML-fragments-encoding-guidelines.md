@@ -100,9 +100,9 @@ Example:
   <date>08/01/1547 09/01/1547</date>
   <plTransit>Ulm</plTransit>
   <plTransitDate>09/01/1574</plTransitDate>
-  <transc>Chel signor Ferrando Gonzaga teneva ordine da Sua Maestà di mettere in Genova di più trecento fanti sotto il colonnello Augustino Spinola, per assicurarsi meglio delle cose di quella città intendendosi massime che si fortificava Antibo, et che quattro galere di Marsilia si preparavano per accostarsi a Genova. Chel Duca d'Alva non era ancora partito per Spagna perche si attendeva a mosse confulse in quella corte.</transc>
-<newsTopic>Diplomacy</newsTopic>
-<newsTopic>Health</newsTopic>
+  <transc>Chel signor Ferrando Gonzaga teneva ordine da Sua Maest&#xE0; di mettere in Genova di pi&#xF9; trecento fanti sotto il colonnello Augustino Spinola, per assicurarsi meglio delle cose di quella citt&#xE0; intendendosi massime che si fortificava Antibo, et che quattro galere di Marsilia si preparavano per accostarsi a Genova. Chel Duca d'Alva non era ancora partito per Spagna perche si attendeva a mosse confulse in quella corte.</transc>
+  <newsTopic>Diplomacy</newsTopic>
+  <newsTopic>Health</newsTopic>
   <wordCount>66</wordCount>
   <position>1</position>
 </newsFrom>
@@ -129,9 +129,10 @@ If a news transcription continues in the following folio, please leave the `<tra
 Example in next folio:
 ```xml
    partito per Spagna perche si attendeva a mosse confulse in quella corte.</transc>
-   <newsTopic>Health</newsTopic>
-   <wordCount>66</wordCount>
-   <position>4</position>
+   <newsTopic>Diplomacy</newsTopic>
+  <newsTopic>Health</newsTopic>
+  <wordCount>66</wordCount>
+  <position>1</position>
 </newsFrom>
 ```
 
