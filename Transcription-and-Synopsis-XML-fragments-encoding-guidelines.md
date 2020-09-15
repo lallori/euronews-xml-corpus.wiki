@@ -40,11 +40,13 @@ Image 1 - MIA’s  transcription edit view
 
 ## 1.a Rules for Place Names
 Place names must be typed in directly in the xml inside the following tags:
+```xml
 <hub>$placename</hub>
 
 <from>$placename</from>
 
 <plTransit>$placename<plTransit>
+```
 
 What to type in has to be checked on to https://www.openstreetmap.org/ before putting it in. If unsure double check it with the tgn (by searching the place name in the MIA place search).
 
