@@ -38,6 +38,20 @@ To be able to include additional fields for the Euronews project inside the MIA 
 Image 1 - MIA’s  transcription edit view
 
 
+## 1.a Rules for Place Names
+Place names must be typed in directly in the xml inside the following tags:
+<hub>$placename</hub>
+
+<from>$placename</from>
+
+<plTransit>$placename<plTransit>
+
+What to type in has to be checked on to https://www.openstreetmap.org/ before putting it in. If unsure double check it with the tgn (by searching the place name in the MIA place search).
+
+If still unsure please contact Lorenzo at lorenzo.allori@gmail.com. 
+
+
+
 ## 2. Rules for Transcriptions
 XML tags must be inserted into the transcription edit view.
 
