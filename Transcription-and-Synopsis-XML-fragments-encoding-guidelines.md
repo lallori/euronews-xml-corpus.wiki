@@ -35,6 +35,7 @@ To be able to include additional fields for the Euronews project inside the MIA 
 
 
 [[https://github.com/lallori/euronews-documentation/blob/master/images/image1.png]]
+
 Image 1 - MIA’s  transcription edit view
 
 
@@ -45,7 +46,7 @@ Place names must be typed in directly in the xml inside the following tags:
 
 <from>$placename</from>
 
-<plTransit>$placename<plTransit>
+<plTransit>$placename</plTransit>
 ```
 
 What to type in has to be checked on to https://www.openstreetmap.org/ before putting it in. If unsure double check it with the tgn (by searching the place name in the MIA place search).
