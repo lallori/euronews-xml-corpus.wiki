@@ -26,7 +26,7 @@ XSD Schema: TODO
 - NewsHeader
 - NewsFrom
 3. Case Scenario
-4. Rules for Synopses
+4. How can I check if my XML is correctly formatted and/or write it easily?
 
 ***
 
@@ -305,7 +305,8 @@ _Encoded transcription:_
 ```
 
 
-4. How can I check if my XML is correctly formatted and/or write it easily?
+## 4. How can I check if my XML is correctly formatted and/or write it easily?
+
 You can use this online editor: https://codemirror.net/demo/xmlcomplete.html
 
 
