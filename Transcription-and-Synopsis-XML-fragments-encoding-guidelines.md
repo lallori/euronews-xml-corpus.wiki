@@ -305,8 +305,8 @@ _Encoded transcription:_
 ```
 
 
-4. Rules for Synopses
-TODO
+4. How can I check if my XML is correctly formatted and/or write it easily?
+You can use this online editor: https://codemirror.net/demo/xmlcomplete.html
 
 
 
