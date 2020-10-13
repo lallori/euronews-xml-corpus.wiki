@@ -25,6 +25,7 @@ XSD Schema: TODO
 2. Rules for Transcriptions
 - NewsHeader
 - NewsFrom
+- plTransit
 3. Case Scenario
 4. How can I check if my XML is correctly formatted and/or write it easily?
 
@@ -46,7 +47,7 @@ Place names must be typed in directly in the xml inside the following tags:
 
 <from>$placename</from>
 
-<plTransit>$placename</plTransit>
+<plTransit>$placename</plTransit> 
 ```
 
 What to type in has to be checked on to https://www.openstreetmap.org/ before putting it in. If unsure double check it with the tgn (by searching the place name in the MIA place search).
