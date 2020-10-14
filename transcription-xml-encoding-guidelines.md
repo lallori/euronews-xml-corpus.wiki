@@ -85,7 +85,7 @@ NOTABENE: there should be always a complete UNIQUE header date. If there is not,
 
 Example: if we know only the year 1620 of a avviso we put 
 ```xml
-<date>01/01/1559</date><dateUnsure>y</dateUnsure>
+<date>01/01/1620</date><dateUnsure>y</dateUnsure>
 ```
 HINT: With UNIQUE we mean that, if there is more than one date in the newsHeader title, the most recent should be put in the xml
 
