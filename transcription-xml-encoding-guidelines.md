@@ -81,13 +81,14 @@ Example:
 </newsHeader>
 ```
 
-NOTABENE: here should be always a complete UNIQUE header date. If there is not we put one with the unsureDate to yes. 
+NOTABENE: there should be always a complete UNIQUE header date. If there is not, we put one (which we presume it is the most correct), with the unsureDate to yes. 
 
 Example: if we know only the year 1620 of a avviso we put 
-
 ```xml
 <date>01/01/1559</date><dateUnsure>y</dateUnsure>
 ```
+HINT: With UNIQUE we mean that, if there is more than one date in the newsHeader title, the most recent should be put in the xml
+
 ### 2.1. NewsFrom
 It identifies the single news - identified by tag `<newsFrom>` which has three subfields
 Place where the news is from - identified by tag `<from>`
