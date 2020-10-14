@@ -81,6 +81,13 @@ Example:
 </newsHeader>
 ```
 
+NOTABENE: here should be always a complete UNIQUE header date. If there is not we put one with the unsureDate to yes. 
+
+Example: if we know only the year 1620 of a avviso we put 
+
+```xml
+<date>01/02/1559</date><dateUnsure>y</dateUnsure>
+```
 ### 2.1. NewsFrom
 It identifies the single news - identified by tag `<newsFrom>` which has three subfields
 Place where the news is from - identified by tag `<from>`
