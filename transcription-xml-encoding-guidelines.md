@@ -124,8 +124,7 @@ Example:
 <newsFrom>
   <from>Augsburg</from>
   <date>08/01/1547 09/01/1547</date>
-  <plTransit>Ulm</plTransit>
-  <plTransitDate>09/01/1574</plTransitDate>
+  <plTransit date="09/01/1574" stage="1">Ulm</plTransit>
   <transc>Chel signor Ferrando Gonzaga teneva ordine da Sua Maest&#xE0; di mettere in Genova di pi&#xF9; trecento fanti sotto il colonnello Augustino Spinola, per assicurarsi meglio delle cose di quella citt&#xE0; intendendosi massime che si fortificava Antibo, et che quattro galere di Marsilia si preparavano per accostarsi a Genova. Chel Duca d'Alva non era ancora partito per Spagna perche si attendeva a mosse confulse in quella corte.</transc>
   <newsTopic>Diplomacy</newsTopic>
   <newsTopic>Health</newsTopic>
@@ -170,6 +169,14 @@ If a <date> or a <hub> or a <from> is/are unsure. Please insert the unsure tag a
 ```
 Inside the unsure tag you must insert the character “y”.
 
+N.B. In case of place of transit you should add attributes for each place of transit see example below:
+
+```xml
+<plTransit date="17/02/1575" stage="0">Istambul</plTransit>
+<plTransit date="17/02/1575" stage="1">Koroni</plTransit>
+<plTransit date="20/02/1575" unsure="y" stage="2">Zante</plTransit>
+<plTransit date="13/03/1575" stage="3">Napoli</plTransit>
+```
 
 ## 3. Case Scenario
 We find an Avviso which comprises three folios, 12r and 12v, and the transcription continues on 13r.
