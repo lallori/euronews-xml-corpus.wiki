@@ -169,7 +169,10 @@ If a <date> or a <hub> or a <from> is/are unsure. Please insert the unsure tag a
 ```
 Inside the unsure tag you must insert the character “y”.
 
-N.B. In case of place of transit you should add attributes for each place of transit see example below:
+
+### 2.3. Place of Transit (plTransit tag)
+
+In case of place of transit you should add attributes for each place of transit see example below:
 
 ```xml
 <plTransit date="17/02/1575" stage="0">Istambul</plTransit>
@@ -177,6 +180,9 @@ N.B. In case of place of transit you should add attributes for each place of tra
 <plTransit date="20/02/1575" unsure="y" stage="2">Zante</plTransit>
 <plTransit date="13/03/1575" stage="3">Napoli</plTransit>
 ```
+N.B.
+- stage is the order 1 is the first place of transit incremented by one each time you add a new one.
+- IMPORTANT: date should be always present try to guess one, if you guessed please add the attribute unsure to y (unsure="y")
 
 ## 3. Case Scenario
 We find an Avviso which comprises three folios, 12r and 12v, and the transcription continues on 13r.
