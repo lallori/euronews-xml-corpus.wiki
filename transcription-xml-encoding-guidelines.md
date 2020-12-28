@@ -122,7 +122,7 @@ N.B. [...] identifies only an empty transcription, please use it only inside thi
 Example:
 ```xml
 <newsFrom>
-  <from>Augsburg</from>
+  <from>Augsburg, Augsburg</from>
   <date>08/01/1547 09/01/1547</date>
   <plTransit date="09/01/1574" stage="1">Ulm</plTransit>
   <transc>Chel signor Ferrando Gonzaga teneva ordine da Sua Maest&#xE0; di mettere in Genova di pi&#xF9; trecento fanti sotto il colonnello Augustino Spinola, per assicurarsi meglio delle cose di quella citt&#xE0; intendendosi massime che si fortificava Antibo, et che quattro galere di Marsilia si preparavano per accostarsi a Genova. Chel Duca d'Alva non era ancora partito per Spagna perche si attendeva a mosse confulse in quella corte.</transc>
@@ -147,7 +147,12 @@ or
 Multiple values in subfields `<date>` have to be separated by white spaces:
 `<date>12/02/1547 14/02/1547</date>`
 
-Date format to be used is DD/MM/YYYY - put 0 if single number (02 as February)- put “NA” if a value is not present (NA/02/1547).
+IMPORTANT: if you have multiple date assigned to one place for example Rome 19/06/1719 20/06/1719 you should put it like this:
+`<from>Roma, Roma</from><date>19/06/1719 20/06/1719</date>`
+
+Date format to be used is DD/MM/YYYY - put 0 if single number (02 as February)- if the day or the month is not present please use the first day of the month or a month which could be ok and set the date as unsure:
+`<dateUnsure>y</dateUnsure>`
+Please avoid the use of NA such as NA/02/1547.
 
 If a news transcription continues in the following folio, please leave the `<transc>` open and close the `</transc>` in the next folio.
 
@@ -164,7 +169,9 @@ Example in next folio:
 If a <date> or a <hub> or a <from> is/are unsure. Please insert the unsure tag after the specific tag such as: 
 ```xml
 <date>09/01/1574</date><dateUnsure>y</dateUnsure>
+
 <hub>Augusta</hub><hubUnsure>y</hubUnsure>
+
 <from>Ulm</from><fromUnsure>y</fromUnsure>
 ```
 Inside the unsure tag you must insert the character “y”.
@@ -329,7 +336,10 @@ _Encoded transcription:_
 
 ## 4. How can I check if my XML is correctly formatted and/or write it easily?
 
+You can install vscode with the xml extesions: https://code.visualstudio.com/download
+
 You can use this online editor: https://codemirror.net/demo/xmlcomplete.html
+
 
 
 
