@@ -1,7 +1,7 @@
 
 # Status of this Document
-Version: 1.1.0
-Last update date: 29/12/2020
+Version: 1.1.1
+Last update date: 2/1/2021
 
 Editors:
 Lorenzo Allori <lorenzo.allori@gmail.com>
