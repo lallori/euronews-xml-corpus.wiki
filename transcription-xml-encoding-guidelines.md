@@ -82,7 +82,7 @@ Example:
 </newsHeader>
 ```
 
-NOTABENE: there should be always a complete UNIQUE header date. If there is not, we put one (which we presume it is the most correct), with the unsureDate to yes. 
+NOTABENE: there should be always a complete UNIQUE header date. If there is not, we put one (which we presume it is the most correct), with the unsureDate to yes. <hub>NA</hub>
 
 Example: if we know only the year 1620 of a avviso we put 
 ```xml
