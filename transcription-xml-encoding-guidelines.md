@@ -109,7 +109,7 @@ N.B. the "from" tag value can contain also a specific address for example a stre
 [Example on openstreetmap.org "Palazzo Vecchio Firenze"](https://www.openstreetmap.org/search?query=palazzo%20vecchio%20firenze#map=19/43.76915/11.25670)
 
 
-* newsTopic: Health, Military, Religion, Diplomacy, Commerce, Politics, Dynasty, Nature, Government, Art.
+* newsTopic: Health, Military, Religion, Diplomacy, Commerce, Politics, Dynasty, Nature, Government, Art, Movement.
 
 * wordCount (count of the words in the single news - It is not the number of words in the transcription but one of the manuscript image use the transcription if complete). Words with apostrophes count as a single word.  - identified by tag `<wordCount>`
 
@@ -156,7 +156,8 @@ Multiple values in subfields `<date>` have to be separated by white spaces:
 `<date>12/02/1547 14/02/1547</date>`
 
 IMPORTANT: if you have multiple date assigned to one place for example Rome 19/06/1719 20/06/1719 you should put it like this:
-`<from>Roma, Roma</from><date>19/06/1719 20/06/1719</date>`
+`<from>Roma, Roma</from><date>19/06/1719 20/06/1719</date>` `<from>Roma, Bologna, Firenze</from><date>19/06/1719 na/na/na na/na/na</date>` 
+
 
 Date format to be used is DD/MM/YYYY - put 0 if single number (02 as February)- if the day or the month is not present please use the first day of the month or a month which could be ok and set the date as unsure:
 `<dateUnsure>y</dateUnsure>`
