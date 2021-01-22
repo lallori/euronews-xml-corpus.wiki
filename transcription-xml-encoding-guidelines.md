@@ -67,7 +67,6 @@ It is the Title in the Avviso - identified by xml tag `<newsHeader>` which has t
 Place where the avviso is from - identified by tag in the original name `<hub>`
 Date in the title  - identified by tag `<date>`
 Place of Transit - identified by tag `<plTransit>`
-Place of Transit Date - identified by tag `<plTransitDate>`
 Transcription of the actual title  - identified by tag `<transc>`
 
 Example:
@@ -76,8 +75,7 @@ Example:
 <newsHeader>
   <hub>Augsburg</hub>
   <date>09/01/1574</date>
-  <plTransit>Ulm</plTransit>
-  <plTransitDate>09/01/1574</plTransitDate>
+  <plTransit date="01/03/1635" dateUnsure="y" fromUnsure="y" refersToPlace="Amsterdam" via="letter">Florence</plTransit>
   <transc>Summario d'avvisi per lettere dalla Corte Cesarea delli 8 et 9 di Gennaio 1547 date in Augusta.</transc>
 </newsHeader>
 ```
@@ -95,7 +93,6 @@ It identifies the single news - identified by tag `<newsFrom>` which has three s
 Place where the news is from - identified by tag `<from>`
 Date in the news  - identified by tag `<date>`
 Place of Transit   - identified by tag `<plTransit>`
-Place of Transit Date  - identified by tag `<plTransitDate>`
 Transcription of the news  - identified by tag `<transc>`
 
 N.B.the “hub” of the first title is actually in 95% of the cases the Place of Compilation and must be inserted in the appropriate field in the Places section. 
@@ -132,7 +129,7 @@ Example:
 <newsFrom>
   <from>Augsburg, Augsburg</from>
   <date>08/01/1547 09/01/1547</date>
-  <plTransit date="09/01/1574" stage="1">Ulm</plTransit>
+  <plTransit date="04/01/1547" dateUnsure="y" fromUnsure="y" refersToPlace="Augsburg" via="letter">Florence</plTransit>
   <transc>Chel signor Ferrando Gonzaga teneva ordine da Sua Maest&#xE0; di mettere in Genova di pi&#xF9; trecento fanti sotto il colonnello Augustino Spinola, per assicurarsi meglio delle cose di quella citt&#xE0; intendendosi massime che si fortificava Antibo, et che quattro galere di Marsilia si preparavano per accostarsi a Genova. Chel Duca d'Alva non era ancora partito per Spagna perche si attendeva a mosse confulse in quella corte.</transc>
   <newsTopic>Diplomacy</newsTopic>
   <newsTopic>Health</newsTopic>
@@ -191,14 +188,18 @@ Inside the unsure tag you must insert the character “y”.
 In case of place of transit you should add attributes for each place of transit see example below:
 
 ```xml
-<plTransit date="17/02/1575" stage="0">Istambul</plTransit>
-<plTransit date="17/02/1575" stage="1">Koroni</plTransit>
-<plTransit date="20/02/1575" unsure="y" stage="2">Zante</plTransit>
-<plTransit date="13/03/1575" stage="3">Napoli</plTransit>
+<plTransit date="04/01/1547" dateUnsure="y" fromUnsure="y" refersToPlace="Augsburg" via="letter">Istambul</plTransit>
+<plTransit date="17/02/1575" dateUnsure="y" fromUnsure="y" refersToPlace="Augsburg" via="letter">Koroni</plTransit>
+<plTransit date="20/02/1575" dateUnsure="y" fromUnsure="y" refersToPlace="Augsburg" via="letter">Zante</plTransit>
+<plTransit date="13/03/1575" dateUnsure="y" fromUnsure="y" refersToPlace="Augsburg" via="letter">Napoli</plTransit>
+
 ```
 N.B.
-- stage is the order 1 is the first place of transit incremented by one each time you add a new one.
-- IMPORTANT: date should be always present try to guess one, if you guessed please add the attribute unsure to y (unsure="y")
+- the order is given by the value in the attribute `date=`.
+- IMPORTANT: date should be always present try to guess one, if you guessed please add the attribute unsure to y (dateUnsure="y")
+- fromUnsure="y" means that you are not sure of the place in the tag value (Ex. Instambul)
+- refersToPlace="$placeName" refers to a place listed in the newsFrom
+- via="$medium" refers to the medium used? (STILL TO BE DEFINED)
 
 ## 3. Case Scenario
 We find an Avviso which comprises three folios, 12r and 12v, and the transcription continues on 13r.
