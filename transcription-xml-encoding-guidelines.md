@@ -80,6 +80,12 @@ Example:
 </newsHeader>
 ```
 
+plTransit Attributes:
+- refersToPlace: (i) if the place of transit is referred to all places in the newsFrom section you do not put it, if there is same place of transit but referred to more than one place, you create another plTransit entry with the other refersToPlace attribute.
+
+
+
+
 NOTABENE: there should be always a complete UNIQUE header date. If there is not, we put one (which we presume it is the most correct), with the unsureDate to yes. <hub>NA</hub>
 
 Example: if we know only the year 1620 of a avviso we put 
