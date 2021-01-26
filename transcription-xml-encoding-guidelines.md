@@ -106,7 +106,7 @@ N.B. the "from" tag value can contain also a specific address for example a stre
 [Example on openstreetmap.org "Palazzo Vecchio Firenze"](https://www.openstreetmap.org/search?query=palazzo%20vecchio%20firenze#map=19/43.76915/11.25670)
 
 
-* newsTopic: Health, Military, Religion, Diplomacy, Commerce, Politics, Dynasty, Nature, Government, Art, Movement.
+* newsTopic: Health, Military, Religion, Diplomacy, Commerce, Politics, Dynasty, Nature, Government, Art, Movement, Law and Order.
 
 * wordCount (count of the words in the single news - It is not the number of words in the transcription but one of the manuscript image use the transcription if complete). Words with apostrophes count as a single word.  - identified by tag `<wordCount>`
 
