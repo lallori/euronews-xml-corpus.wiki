@@ -80,8 +80,7 @@ Example:
 </newsHeader>
 ```
 
-plTransit Attributes:
-- refersToPlace: (i) if the place of transit is referred to all places in the newsFrom section you do not put it, if there is same place of transit but referred to more than one place, you create another plTransit entry with the other refersToPlace attribute.
+for plTransit attributes see 2.3
 
 
 
@@ -204,8 +203,9 @@ N.B.
 - the order is given by the value in the attribute `date=`.
 - IMPORTANT: date should be always present try to guess one, if you guessed please add the attribute unsure to y (dateUnsure="y")
 - fromUnsure="y" means that you are not sure of the place in the tag value (Ex. Instambul)
-- refersToPlace="$placeName" refers to a place listed in the newsFrom
+- refersToPlace="$placeName" refers to a place listed in the newsFrom - (i) if the place of transit is referred to all places in the newsFrom section you do not put it, if there is same place of transit but referred to more than one place, you create another plTransit entry with the other refersToPlace attribute.
 - via="$medium" refers to the medium used? (STILL TO BE DEFINED)
+
 
 ## 3. Case Scenario
 We find an Avviso which comprises three folios, 12r and 12v, and the transcription continues on 13r.
