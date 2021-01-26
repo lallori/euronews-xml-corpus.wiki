@@ -204,7 +204,8 @@ N.B.
 - IMPORTANT: date should be always present try to guess one, if you guessed please add the attribute unsure to y (dateUnsure="y")
 - fromUnsure="y" means that you are not sure of the place in the tag value (Ex. Instambul)
 - refersToPlace="$placeName" refers to a place listed in the newsFrom - (i) if the place of transit is referred to all places in the newsFrom section you do not put it, if there is same place of transit but referred to more than one place, you create another plTransit entry with the other refersToPlace attribute.
-- via="$medium" refers to the medium used? (STILL TO BE DEFINED)
+- via="$medium" refers to the medium used? (STILL TO BE DEFINED- ship, courrier?? ) DO NOT USE
+- mode="" -- (STILL TO BE DEFINED- letter, word of mouth) DO NOT USE
 
 
 ## 3. Case Scenario
