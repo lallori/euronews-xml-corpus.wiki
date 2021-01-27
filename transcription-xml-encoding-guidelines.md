@@ -104,7 +104,7 @@ N.B.the “hub” of the first title is actually in 95% of the cases the Place o
 
 N.B. each “from” value should be typed in with the name of the Principal name in the MIA database (normally is the name of the place in its language, for ex. London (not Londra), Roma (not Rome).
 
-N.B. the "from" tag value can contain also a specific address for example a street or a square or a building. This has to be entered WITHOUTH and comma and must be tested on openstreetmap.org. When entered on openstreet map it should appear as the first result. For example: "Piazza del Carmine Firenze".
+N.B. the "from" tag value can contain also a specific address for example a street or a square or a building. This has to be entered WITHOUTH a comma and must be tested on openstreetmap.org. When entered on openstreet map it should appear as the first result. For example: "Piazza del Carmine Firenze".
 
 [Example on openstreetmap.org "Piazza del Carmine Firenze"](https://www.openstreetmap.org/search?query=piazza%20del%20carmine%20firenze#map=19/43.76867/11.24402)
 
