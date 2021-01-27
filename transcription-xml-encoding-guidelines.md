@@ -102,7 +102,7 @@ Transcription of the news  - identified by tag `<transc>`
 
 N.B.the “hub” of the first title is actually in 95% of the cases the Place of Compilation and must be inserted in the appropriate field in the Places section. 
 
-N.B. each “from” value should be typed in with the name of the Principal name in the MIA database (normally is the name of the place in its language, for ex. London (not Londra), Roma (not Rome).
+N.B. each “from” value should be typed in with the name of the Principal name in the MIA database (normally is the name of the place in its language, for ex. London (not Londra), Roma (not Rome), but it is mandatory to test it on openstreetmap.org
 
 N.B. the "from" tag value can contain also a specific address for example a street or a square or a building. This has to be entered WITHOUTH a comma and must be tested on openstreetmap.org. When entered on openstreet map it should appear as the first result. For example: "Piazza del Carmine Firenze".
 
