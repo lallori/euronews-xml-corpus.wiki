@@ -131,7 +131,7 @@ N.B. [...] identifies only an empty transcription, please use it only inside thi
 Example:
 ```xml
 <newsFrom>
-  <from date="08/01/1547">Augsburg</from>
+  <from date="08/01/1547" dateUnsure="y" fromUnsure="y">Augsburg</from>
   <from date="08/01/1547">Augsburg</from>
   <date>08/01/1547 09/01/1547</date>
   <plTransit date="04/01/1547" dateUnsure="y" fromUnsure="y" refersToPlace="Augsburg" via="letter">Florence</plTransit>
@@ -149,10 +149,10 @@ Multiple value in subfields <hub> have to be separated by , (comma)
 
 
 Multiple entries of <from> instead create multiple <from> tags:
-`<from date="08/01/1547">Augsburg</from>
+`<from date="08/01/1547" dateUnsure="y" >Augsburg</from>
   <from date="09/01/1547">Augsburg</from>`
 
-`<from date="08/01/1547">Augsburg</from>
+`<from date="08/01/1547" fromUnsure="y">Augsburg</from>
 <from date="12/01/1547">Paris</from>
 <from date="09/01/1547">London</from>
   <from date="11/01/1547">Rome</from>`
@@ -163,6 +163,19 @@ IMPORTANT IF USING THE OLD SYSTEM WITHOUT ATTRIBUTES: if you have multiple date 
 Date format to be used is DD/MM/YYYY - put 0 if single number (02 as February)- if the day or the month is not present please use the first day of the month or a month which could be ok and set the date as unsure:
 `<dateUnsure>y</dateUnsure>`
 Please avoid the use of NA such as NA/02/1547.
+
+If a date is unsure, please insert the dateUnsure attribute inside the from tag: 
+
+`<from date="08/01/1547" dateUnsure="y" >Augsburg</from>`
+
+If a place name is  unsure, please insert the fromUnsure attribute inside the from tag: 
+
+`<from date="08/01/1547" dateUnsure="y" fromUnsure="y">Augsburg</from>`
+
+If there is no date do not put date attribute:
+<from>Roma</from>
+
+
 
 If a news transcription continues in the following folio, please leave the `<transc>` open and close the `</transc>` in the next folio.
 
@@ -176,16 +189,7 @@ Example in next folio:
 </newsFrom>
 ```
 
-If a date is  unsure, please insert the dateUnsure attribute inside the from tag: 
 
-`<from date="08/01/1547" dateUnsure="y" >Augsburg</from>`
-
-If a place name is  unsure, please insert the fromUnsure attribute inside the from tag: 
-
-`<from date="08/01/1547" dateUnsure="y" fromUnsure="y">Augsburg</from>`
-
-If there is no date do not put date attribute:
-<from>Roma</from>
 
  
 
