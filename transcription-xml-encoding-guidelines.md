@@ -143,19 +143,22 @@ Example:
 </newsFrom>
 ```
 
-N.B. 
+IMPORTANT IF USING THE OLD SYSTEM WITHOUT ATTRIBUTES N.B. 
 Multiple value in subfields <hub> have to be separated by , (comma)
 `<hub>Ulm, England</hub>`
 
-
+NEW SYSTEM:
 Multiple entries of <from> instead create multiple <from> tags:
 `<from date="08/01/1547" dateUnsure="y" >Augsburg</from>
   <from date="09/01/1547">Augsburg</from>`
 
-`<from date="08/01/1547" fromUnsure="y">Augsburg</from>
+`<from date="08/01/1547" fromUnsure="y" fromChild="Piazza del Carmine">Firenze</from>
 <from date="12/01/1547">Paris</from>
 <from date="09/01/1547">London</from>
   <from date="11/01/1547">Rome</from>`
+
+N.B. the fromChild attribure in the <from> tag is used to specifiy a specific child of a place such as "Piazza del Carmine" in Firenze.
+<from date="08/01/1547" fromUnsure="y" fromChild="Piazza del Carmine">Firenze</from>
 
 IMPORTANT IF USING THE OLD SYSTEM WITHOUT ATTRIBUTES: if you have multiple date assigned to one place for example Rome 19/06/1719 20/06/1719 you should put it like this:
 `<from>Roma, Roma</from><date>19/06/1719 20/06/1719</date>` `<from>Roma, Bologna, Firenze</from><date>19/06/1719 na/na/na na/na/na</date>` 
