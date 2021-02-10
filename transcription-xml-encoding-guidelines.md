@@ -157,11 +157,6 @@ Multiple entries of <from> instead create multiple <from> tags:
 <from date="09/01/1547">London</from>
   <from date="11/01/1547">Rome</from>`
 
-If you have a date but a place of origin or a hub cannot be inferred, please do insert unknown:
-`<hub>NA</hub>`
-or
-`<from>NA</from>`
-
 IMPORTANT IF USING THE OLD SYSTEM WITHOUT ATTRIBUTES: if you have multiple date assigned to one place for example Rome 19/06/1719 20/06/1719 you should put it like this:
 `<from>Roma, Roma</from><date>19/06/1719 20/06/1719</date>` `<from>Roma, Bologna, Firenze</from><date>19/06/1719 na/na/na na/na/na</date>` 
 
@@ -183,14 +178,16 @@ Example in next folio:
 
 If a date is  unsure, please insert the dateUnsure attribute inside the from tag: 
 
-
 `<from date="08/01/1547" dateUnsure="y" >Augsburg</from>`
 
 If a place name is  unsure, please insert the fromUnsure attribute inside the from tag: 
 
 `<from date="08/01/1547" dateUnsure="y" fromUnsure="y">Augsburg</from>`
 
+If there is no date do not put date attribute:
+<from>Roma</from>
 
+ 
 
 ### 2.3. Place of Transit (plTransit tag)
 
