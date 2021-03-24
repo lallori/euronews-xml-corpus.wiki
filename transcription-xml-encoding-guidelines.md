@@ -133,7 +133,6 @@ Example:
 <newsFrom>
   <from date="08/01/1547" dateUnsure="y" fromUnsure="y">Augsburg</from>
   <from date="08/01/1547">Augsburg</from>
-  <date>08/01/1547 09/01/1547</date>
   <plTransit date="04/01/1547" dateUnsure="y" fromUnsure="y" refersToPlace="Augsburg" via="letter">Florence</plTransit>
   <transc>Chel signor Ferrando Gonzaga teneva ordine da Sua Maest&#xE0; di mettere in Genova di pi&#xF9; trecento fanti sotto il colonnello Augustino Spinola, per assicurarsi meglio delle cose di quella citt&#xE0; intendendosi massime che si fortificava Antibo, et che quattro galere di Marsilia si preparavano per accostarsi a Genova. Chel Duca d'Alva non era ancora partito per Spagna perche si attendeva a mosse confulse in quella corte.</transc>
   <newsTopic>Diplomacy</newsTopic>
