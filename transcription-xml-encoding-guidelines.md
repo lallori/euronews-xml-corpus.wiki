@@ -208,9 +208,9 @@ N.B.
 - stage="" you follow the order in the text (stage 1 is the closest stage to that hub and has the earliest date.)
 - IMPORTANT: date should be always present try to guess one, if you guessed please add the attribute unsure to y (dateUnsure="y")
 - fromUnsure="y" means that you are not sure of the place in the tag value (Ex. Instambul)
-- refersToPlace="placeName" refers to a place listed in the newsFrom. If there is same place of transit but refers to more places, put them between comma (for exemple: refersToPlace="Augsburg, Genova")
-- via="mail" refers to the medium used? (mail, extraordinary mail, diplomat, soldier, slave, woman, ship, merchant, noble, ecclesiastic, other)
-- mode="" (oral, writte)
+- refersToPlace="placeName" refers to a place listed in the newsFrom. It the place of transit refers to more places, put them between comma (for exemple: refersToPlace="Augsburg, Genova")
+- via="" attribute refers to the person who brings/sends/conveys the news from the place of transit to the hub. (mail, extraordinary mail, diplomat, soldier, slave, woman, ship, merchant, noble, ecclesiastic, other)
+- mode="" (oral, written)
 
 
 ## 3. Case Scenario
