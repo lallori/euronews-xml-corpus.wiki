@@ -103,12 +103,7 @@ N.B.the “hub” of the first title is actually in 95% of the cases the Place o
 
 N.B. each “from” value should be typed in with the name of the Principal name in the MIA database (normally is the name of the place in its language, for ex. London (not Londra), Roma (not Rome), but it is mandatory to test it on openstreetmap.org
 
-N.B. the "from" tag value can contain also a specific address for example a street or a square or a building. This has to be entered WITHOUT a comma and must be tested on openstreetmap.org. When entered on openstreet map it should appear as the first result. For example: "Piazza del Carmine Firenze".
-
-[Example on openstreetmap.org "Piazza del Carmine Firenze"](https://www.openstreetmap.org/search?query=piazza%20del%20carmine%20firenze#map=19/43.76867/11.24402)
-
-[Example on openstreetmap.org "Palazzo Vecchio Firenze"](https://www.openstreetmap.org/search?query=palazzo%20vecchio%20firenze#map=19/43.76915/11.25670)
-
+N.B. the "from" tag value cannot contain a specific address for example a street or a square or a building. It should contain only a city name. To identify a street or a square or a building use the from attribute <from fromChild="Piazza del Carmine">Firenze</from>
 
 * newsTopic: Health, Military, Religion, Diplomacy, Commerce, Politics, Dynasty, Nature, Government, Art, Movement, Law and Order.
 
