@@ -199,19 +199,18 @@ Example in next folio:
 In case of place of transit you should add attributes for each place of transit see example below:
 
 ```xml
-<plTransit date="04/01/1547" dateUnsure="y" fromUnsure="y" refersToPlace="Augsburg" via="letter">Istambul</plTransit>
-<plTransit date="17/02/1575" dateUnsure="y" fromUnsure="y" refersToPlace="Augsburg" via="letter">Koroni</plTransit>
-<plTransit date="20/02/1575" dateUnsure="y" fromUnsure="y" refersToPlace="Augsburg" via="letter">Zante</plTransit>
-<plTransit date="13/03/1575" dateUnsure="y" fromUnsure="y" refersToPlace="Augsburg" via="letter">Napoli</plTransit>
-
+<plTransit date="13/03/1575" dateUnsure="y" fromUnsure="y" refersToPlace="Ankara,Instabul,Greece" via="ship" mode="written" stage="1">Napoli</plTransit>
+<plTransit date="20/02/1575" dateUnsure="y" fromUnsure="y" refersToPlace="Ankara,Instabul,Greece" via="slave" mode="oral" stage="2">Zante</plTransit>
+<plTransit date="17/02/1575" dateUnsure="y" fromUnsure="y" refersToPlace="Ankara,Instabul" stage="3">Koroni</plTransit>
+<plTransit date="04/01/1547" dateUnsure="y" fromUnsure="y" refersToPlace="Ankara" via="noble" mode="oral" stage="4">Istambul</plTransit>
 ```
 N.B.
-- the order is given by the value in the attribute `date=`.
+- stage="" you follow the order in the text (stage 1 is the closest stage to that hub and has the earliest date.)
 - IMPORTANT: date should be always present try to guess one, if you guessed please add the attribute unsure to y (dateUnsure="y")
 - fromUnsure="y" means that you are not sure of the place in the tag value (Ex. Instambul)
-- refersToPlace="$placeName" refers to a place listed in the newsFrom - (i) if the place of transit is referred to all places in the newsFrom section you do not put it, if there is same place of transit but referred to more than one place, you create another plTransit entry with the other refersToPlace attribute.
-- via="$medium" refers to the medium used? (STILL TO BE DEFINED- ship, courrier?? ) DO NOT USE
-- mode="" -- (STILL TO BE DEFINED- letter, word of mouth) DO NOT USE
+- refersToPlace="placeName" refers to a place listed in the newsFrom. If there is same place of transit but refers to more places, put them between comma (for exemple: refersToPlace="Augsburg, Genova")
+- via="mail" refers to the medium used? (mail, extraordinary mail, diplomat, soldier, slave, woman, ship, merchant, noble, ecclesiastic, other)
+- mode="" (oral, writte)
 
 
 ## 3. Case Scenario
